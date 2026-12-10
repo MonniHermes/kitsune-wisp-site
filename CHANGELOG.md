@@ -1,3 +1,10 @@
+## [1.0.1](https://github.com/MonniHermes/kitsune-wisp-site/compare/v1.0.0...v1.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **site:** lien Bluesky vers le handle de domaine personnalisé ([#4](https://github.com/MonniHermes/kitsune-wisp-site/issues/4)) ([0fbba5a](https://github.com/MonniHermes/kitsune-wisp-site/commit/0fbba5a05fdf9347013d6b3aabf33a60ada835c5))
+
 ## [1.0.1-rc.1](https://github.com/MonniHermes/kitsune-wisp-site/compare/v1.0.0...v1.0.1-rc.1) (2026-12-10)
 
 
